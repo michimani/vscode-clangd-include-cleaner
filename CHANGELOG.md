@@ -1,5 +1,14 @@
 # Changelog
 
+## [v1.0.9](https://github.com/michimani/vscode-clangd-include-cleaner/compare/v1.0.8...v1.0.9) - 2026-12-28
+
+- chore(deps): update dependency @biomejs/biome to v2.6.10 by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/129
+- chore(deps): update dependency @types/vscode to v1.150.0 by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/132
+- chore(deps): update dependency @biomejs/biome to v2.6.11 by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/133
+- chore(deps): update node.js by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/128
+- chore(deps): update dependency ovsx to v1.5.0 by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/131
+- chore(deps): update dependency typescript to v7.1.2 by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/134
+
 ## [v1.0.8](https://github.com/michimani/vscode-clangd-include-cleaner/compare/v1.0.7...v1.0.8) - 2026-12-03
 
 - chore(deps): update node.js to v26 by @renovate[bot] in https://github.com/michimani/vscode-clangd-include-cleaner/pull/110
